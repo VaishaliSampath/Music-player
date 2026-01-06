@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background-color: #a6a6ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player {
+    width: 300px;
+    background-color: #c5c5e2;
+    border-radius: 15px;
+    padding: 20px;
+    color: rgb(12, 12, 15);
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.album-art {
+    width: 200px;
+    height: 200px;
+    background-image: url("./album.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    margin: 0 auto 15px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.song-info h3 {
+    font-size: 16px;
+}
+
+.song-info p {
+    font-size: 14px;
+    color: #535353;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.progress-container {
+    width: 100%;
+    height: 6px;
+    background-color: #616161;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 40%;
+    height: 100%;
+    background-color: #ffffff;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 8px 0 15px;
+    color: #000000;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.controls button {
+    background-color: #b4b4ff;
+    border: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background-color: #ceebff;
+}
+
+.play {
+    font-size: 22px;
+}
